@@ -1,3 +1,5 @@
+
+# THIS WIKI IS A WORK IN PROGRESS
 Welcome to the BrightSolarModel wiki!
 
 The SDSIG could in theory have a house completely unobscurred  by cloud despite a very high cloud cover. Consider the radical possibility that there is 99% cloud cover, and the remaining 1% clear sky is always between the sun and one of the houses within the spatial domain. Whilst not likely to happen within the code, it highlights the outcome that, just because the sky is 80% clouded, this does not mean that all the houses must also experience 80%, so long as the overall spatial domain statistic is clouse to 80%.
